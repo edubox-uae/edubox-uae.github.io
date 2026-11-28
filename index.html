@@ -71,7 +71,6 @@ footer{text-align:center;padding:40px 6%;color:#667;font-size:.95rem}
 <div class="card"><div class="num">4</div><h3>اطلب واستلم</h3>اطلب الملف عبر واتساب ويصلك ملف PDF جاهز للطباعة.</div>
 </div></section>
 
-<section id="subjects"><h2>كل المواد، كل الصفوف</h2><p class="sub">من الصف الأول حتى الصف الثاني عشر</p><div class="chips" id="grades"></div><div class="chips" id="subj"></div></section>
 
 <section id="curriculum"><h2>المنهج الدراسي: الصف ثم المادة ثم الدرس</h2><p class="sub">نبدأ بنموذج تجريبي: الصف الخامس، العلوم (منهج وزارة التربية والتعليم الإماراتي، Inspire Science). بقية الصفوف والمواد تُضاف تباعاً.</p>
 <div class="chips gsel" id="gsel"><button class="chip g" data-g="1">الصف الأول</button><button class="chip g" data-g="2">الصف الثاني</button><button class="chip g" data-g="3">الصف الثالث</button><button class="chip g" data-g="4">الصف الرابع</button><button class="chip g" data-g="5">الصف الخامس</button><button class="chip g" data-g="6">الصف السادس</button><button class="chip g" data-g="7">الصف السابع</button><button class="chip g" data-g="8">الصف الثامن</button><button class="chip g" data-g="9">الصف التاسع</button><button class="chip g" data-g="10">الصف العاشر</button><button class="chip g" data-g="11">الصف الحادي عشر</button><button class="chip g" data-g="12">الصف الثاني عشر</button></div>
@@ -98,12 +97,6 @@ footer{text-align:center;padding:40px 6%;color:#667;font-size:.95rem}
 <p>اطلب اختباراً أو ملخصاً بمواصفاتك: المادة، الصف، النوع، المهارة، عدد الأسئلة، وسنعده لك. تابع حالة طلبك خطوة بخطوة.</p>
 <a class="btn" href="https://wa.me/971522151886?text=%D8%A3%D9%86%D8%A7%20%D9%85%D9%87%D8%AA%D9%85%20%D8%A8%D8%B7%D9%84%D8%A8%20%D9%85%D8%AD%D8%AA%D9%88%D9%89%20%D9%85%D8%AE%D8%B5%D8%B5" target="_blank" rel="noopener">اضغط هنا للتواصل عبر واتساب</a></div>
 
-<script>
-var g=["الأول","الثاني","الثالث","الرابع","الخامس","السادس","السابع","الثامن","التاسع","العاشر","الحادي عشر","الثاني عشر"];
-var sb=["اللغة العربية","اللغة الإنجليزية","الرياضيات","العلوم","الفيزياء","الكيمياء","الأحياء","التربية الإسلامية","الدراسات الاجتماعية"];
-document.getElementById("grades").innerHTML=g.map(function(x){return '<span class="chip">الصف '+x+'</span>'}).join("");
-document.getElementById("subj").innerHTML=sb.map(function(x){return '<span class="chip s">'+x+'</span>'}).join("");
-</script>
 <script>
 (function(){var b=document.querySelectorAll("#gsel .g"),p5=document.getElementById("p5"),pn=document.getElementById("pnone");
 function sel(g,scroll){for(var i=0;i<b.length;i++){b[i].classList.toggle("on",b[i].getAttribute("data-g")==String(g));}
