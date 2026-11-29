@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://edubox-uae.github.io/sitemap.xml
